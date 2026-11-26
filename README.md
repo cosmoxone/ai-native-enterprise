@@ -111,7 +111,7 @@
 2. **补充内容**：在对应提纲下填写，建议保留多级标题结构；大改先开 Issue 讨论。
 3. **引用来源**：数据、财报、调研结论必须给原始链接与访问日期；优先一手来源（财报、官方文档、论文）。
 4. **提交 PR**：PR 描述写清「改了什么、证据是什么、争议点在哪」；流程见 [CONTRIBUTING.md](./CONTRIBUTING.md)。
-5. **版本发布**：每个阶段性版本打 tag（如 `v1.0-outline`、`v2.0-outline`），不覆盖旧版本。
+5. **版本发布**：每个阶段性版本打 semver tag（从 `v0.1.0` 开始），不覆盖旧版本。
 
 > 维护者可使用 [`scripts/create_issues.py`](./scripts/create_issues.py) 一键导入首批 issues（先 `--dry-run` 预演）。
 
