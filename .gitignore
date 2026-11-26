@@ -1,0 +1,32 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Dependencies and build output
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+
+# Logs, secrets and local env
+*.log
+.env
+.env.*
+*.local
+
+# Temporary working files
+.tmp-tool-results/
+*.tmp
+*.bak
