@@ -1,6 +1,6 @@
 # 首批 Issues 导入包
 
-这里是「构建 AI 原生企业」的第一批 20 个共建任务，按 [`v1/`](../v1/README.md) 提纲编号组织。完整 issue 正文（要回答的问题、建议产出、参考起点、认领说明）由脚本 [`../scripts/create_issues.py`](../scripts/create_issues.py) 生成。
+这里是「构建 AI 原生企业」的第一批 20 个共建任务，按 [V1 提纲](../README.md) 编号组织。完整 issue 正文（要回答的问题、建议产出、参考起点、认领说明）由脚本 [`../scripts/create_issues.py`](../scripts/create_issues.py) 生成。
 
 ## 一键导入（GitHub CLI）
 
@@ -17,7 +17,7 @@ python3 scripts/create_issues.py
 
 脚本会自动创建 `research`、`data`、`case`、`translation`、`module-01~07` 标签，并按标题查重，可重复运行。若仓库不在默认地址，用 `--repo owner/name` 指定。
 
-也可以在 GitHub 网页手动 New issue，按下表填写标题与标签，正文对照 `v1/` 对应章节展开。
+也可以在 GitHub 网页手动 New issue，按下表填写标题与标签，正文对照根目录 V1 提纲（`01-*.md`～`07-*.md`）对应章节展开。
 
 ## 任务清单
 
@@ -50,4 +50,4 @@ python3 scripts/create_issues.py
 - 模块：`module-01` … `module-07`，与七篇提纲一一对应。
 - 优先级（可选追加）：`P0`、`P1`、`P2`。首批 1–5 为 P0，6–17 为 P1，18–20 为社区基建/补充。
 
-后续每完成一轮调研，可按 `v1/` 各篇末尾的「待研究问题」继续追加 issue。
+后续每完成一轮调研，可按 V1 提纲（根目录各篇）末尾的「待研究问题」继续追加 issue。

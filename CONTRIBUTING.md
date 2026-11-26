@@ -4,7 +4,7 @@
 
 ## 1. 从哪里入手
 
-- 先读 [`README.md`](./README.md) 与 [`v1/README.md`](./v1/README.md)，了解七个主题、边界与版本。
+- 先读 [`README.md`](./README.md)（项目入口与 V1 提纲总纲）与 [`v0/README.md`](./v0/README.md)，了解七个主题、边界与版本。
 - 开放任务见 [Issues](https://github.com/cosmoxone/ai-native-enterprise/issues)；带 `good first issue` 的适合第一次贡献。
 - 每个编号点（如 `03-4.2`）对应提纲中的一个具体题目。认领时在 issue 下评论「认领」，维护者会分配；长时间无进展（建议 30 天）会释放认领。
 
@@ -35,7 +35,7 @@
 
 ## 5. 版本与目录约定
 
-- `v1/` 为当前提纲版，根目录 `01-*.md`～`07-*.md` 为 V0 调研底稿；**不要覆盖旧版本**。
+- 根目录 `01-*.md`～`07-*.md` 为 V1 提纲（当前版本），[`v0/`](./v0/README.md) 为 V0 调研底稿；**不要覆盖旧版本**。
 - 后续结构性改版新建 `v2/`；新增行业案例放 `cases/`，数据放 `data/`，可复用件放 `templates/`，长文来源放 `references/`。
 - 相对链接、英文 slug 文件名；中文正文，专有名词首次出现可附英文。
 
