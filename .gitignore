@@ -30,3 +30,5 @@ build/
 .tmp-tool-results/
 *.tmp
 *.bak
+# Personal/private notes  
+mine/ 
